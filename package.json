@@ -1,0 +1,38 @@
+{
+  "name": "@micahgoodman/sidebar",
+  "version": "1.0.0",
+  "description": "A reusable sidebar layout component for React with searchable list and detail view",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "sidebar",
+    "layout",
+    "list",
+    "search",
+    "detail-view",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/micahgoodman/sidebar"
+  }
+}
